@@ -1,0 +1,9 @@
+# Summary
+
+In this assignment, I worked with SQL using SQLite in Jupyter Notebook to analyze an e-commerce database. I created the required tables, inserted the given sample data, and established relationships between the tables using primary and foreign keys.
+
+I performed various SQL operations such as retrieving records, filtering data using WHERE clauses, sorting results, and limiting outputs. I also used aggregate functions like COUNT(), SUM(), AVG(), MAX(), and MIN() along with GROUP BY and HAVING clauses to analyze customer orders, product details, and sales information.
+
+Additionally, I applied JOIN operations to combine data from multiple tables and generate meaningful business insights. I explored customer behavior, product categories, order status, revenue generation, and sales trends through different SQL queries. I also validated data quality, checked constraints, and understood the importance of transactions and ACID properties in database management.
+
+Through this assignment, I gained hands-on experience in SQL querying, database design, data analysis, and extracting business insights from relational databases using SQLite.
